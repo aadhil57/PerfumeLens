@@ -1,0 +1,29 @@
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Python / Backend (Stage 2)
+backend/__pycache__/
+backend/**/__pycache__/
+*.py[cod]
+backend/.venv/
+backend/venv/
+backend/*.db
+backend/*.sqlite3
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+*.db
+*.sqlite
+*.sqlite3
